@@ -4,19 +4,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <title>Jasuke - Jagung Susu Keju</title>
   <meta name="description" content="Nikmati aneka Jasuke, Jagung Susu Keju, Jagung Cokelat Keju, dan Ketan Susu Keju.">
 
   <style>
     :root {
-      --yellow: #F4B323;
-      --cream: #FFF9EC;
-      --milk: #FCE8A5;
-      --brown: #A85B2A;
-      --orange: #E88A27;
-      --dark: #593A20;
-      --white: #FFFFFF;
+      --yellow: #F5B800;
+      --dark-yellow: #D99B00;
+      --cream: #FFF3D6;
+      --brown: #75452B;
+      --light: #FFFDF7;
+      --text: #443629;
     }
 
     * {
@@ -28,8 +26,8 @@
 
     body {
       font-family: Arial, sans-serif;
-      background: var(--cream);
-      color: var(--dark);
+      background: var(--light);
+      color: var(--text);
       line-height: 1.6;
     }
 
@@ -44,30 +42,31 @@
     }
 
     .logo {
-      font-size: 24px;
+      color: var(--brown);
+      font-size: 23px;
       font-weight: bold;
-      color: var(--dark);
     }
 
     nav a {
+      color: var(--brown);
       text-decoration: none;
-      color: var(--dark);
       margin-left: 20px;
-      font-size: 14px;
       font-weight: bold;
+      font-size: 14px;
     }
 
     nav a:hover {
-      color: var(--white);
+      color: white;
     }
 
     .hero {
+      padding: 65px 7%;
+      min-height: 490px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 35px;
-      padding: 70px 7%;
-      background: linear-gradient(120deg, #FFF1C9, #FFF9EC);
+      background: linear-gradient(120deg, #FFF3D6, #FFE39A);
     }
 
     .hero-text {
@@ -75,7 +74,7 @@
     }
 
     .hero-text small {
-      color: var(--brown);
+      color: var(--dark-yellow);
       font-weight: bold;
       letter-spacing: 2px;
     }
@@ -89,7 +88,7 @@
 
     .hero p {
       margin-bottom: 25px;
-      color: #6F563E;
+      color: #655344;
     }
 
     .hero img {
@@ -103,17 +102,17 @@
 
     .btn {
       display: inline-block;
-      background: var(--orange);
+      background: var(--brown);
       color: white;
-      padding: 13px 24px;
-      border-radius: 30px;
       text-decoration: none;
+      padding: 13px 23px;
+      border-radius: 30px;
       font-weight: bold;
       transition: .2s;
     }
 
     .btn:hover {
-      background: var(--brown);
+      background: #512D1B;
       transform: translateY(-2px);
     }
 
@@ -128,11 +127,11 @@
 
     .section-title h2 {
       color: var(--brown);
-      font-size: 30px;
+      font-size: 31px;
     }
 
     .section-title p {
-      color: #806D57;
+      color: #786B5D;
       margin-top: 8px;
     }
 
@@ -160,7 +159,7 @@
     }
 
     .products {
-      background: #FFF0C6;
+      background: var(--cream);
     }
 
     .product-list {
@@ -197,26 +196,21 @@
       margin-bottom: 8px;
     }
 
-    .product-info p {
-      font-size: 14px;
-      color: #76634F;
-    }
-
     .price {
-      color: var(--orange);
-      font-size: 21px;
+      color: var(--dark-yellow);
+      font-size: 22px;
       font-weight: bold;
-      margin: 12px 0 15px;
+      margin: 12px 0;
     }
 
     .promo {
       background: var(--yellow);
+      color: var(--brown);
       text-align: center;
       padding: 50px 7%;
     }
 
     .promo h2 {
-      color: var(--brown);
       font-size: 29px;
       margin-bottom: 10px;
     }
@@ -227,6 +221,7 @@
 
     .promo .btn {
       background: var(--brown);
+      color: white;
     }
 
     .contact {
@@ -234,16 +229,15 @@
     }
 
     .contact-info {
-      background: white;
+      background: var(--cream);
       max-width: 650px;
       margin: auto;
       padding: 30px;
       border-radius: 18px;
-      box-shadow: 0 5px 18px #00000010;
     }
 
     .contact-info p {
-      margin: 14px 0;
+      margin: 15px 0;
     }
 
     .contact-info strong {
@@ -254,7 +248,7 @@
       background: var(--brown);
       color: white;
       text-align: center;
-      padding: 22px;
+      padding: 23px;
       font-size: 14px;
     }
 
@@ -275,7 +269,7 @@
       }
 
       .hero h1 {
-        font-size: 34px;
+        font-size: 35px;
       }
 
       .hero img, .about img {
@@ -302,7 +296,7 @@
     <nav>
       <a href="#beranda">Beranda</a>
       <a href="#profil">Profil</a>
-      <a href="#produk">Produk</a>
+      <a href="#produk">Menu</a>
       <a href="#kontak">Lokasi</a>
     </nav>
   </header>
@@ -310,125 +304,88 @@
   <!-- BERANDA -->
   <section class="hero" id="beranda">
     <div class="hero-text">
-      <small>MANIS • GURIH • LEZAT</small>
-
-      <h1>Nikmatnya Jagung, Susu, dan Keju dalam Satu Sajian!</h1>
-
+      <small>MANIS • GURIH • NIKMAT</small>
+      <h1>Jasuke Lezat, Teman Santai Setiap Saat!</h1>
       <p>
-        Rasakan perpaduan jagung yang lezat dengan susu dan keju,
-        serta berbagai pilihan topping yang menggugah selera.
-        Cocok dinikmati kapan saja!
+        Nikmati perpaduan jagung manis, susu, dan keju
+        dengan cita rasa yang lezat. Tersedia juga pilihan
+        cokelat keju dan ketan susu keju.
       </p>
-
       <a class="btn" href="#produk">Lihat Menu Kami</a>
     </div>
 
     <img
       src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=1000&q=85"
-      alt="Jagung manis segar">
+      alt="Jagung manis">
   </section>
 
   <!-- PROFIL USAHA -->
   <section id="profil">
     <div class="about">
-
       <img
-        src="https://images.unsplash.com/photo-1601593768793-8b1b7e7f4b4c?auto=format&fit=crop&w=900&q=85"
-        alt="Olahan jagung">
+        src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=900&q=85"
+        alt="Jagung untuk bahan Jasuke">
 
       <div class="about-text">
         <h2>Tentang Jasuke</h2>
-
         <p>
           Jasuke merupakan usaha makanan ringan yang menawarkan
-          olahan jagung dengan perpaduan susu, keju, dan berbagai
-          bahan pelengkap yang menghasilkan cita rasa manis dan gurih.
+          sajian berbahan dasar jagung dan ketan dengan aneka
+          perpaduan topping yang menggugah selera.
         </p>
-
         <p>
-          Kami menyediakan pilihan menu Jasuke dan olahan ketan
-          dengan harga terjangkau. Cocok dijadikan camilan untuk
-          menemani waktu santai bersama keluarga maupun teman.
+          Kami menyediakan pilihan menu Jagung Susu Keju,
+          Jagung Cokelat Keju, dan Ketan Susu Keju dengan harga
+          yang terjangkau. Cocok dinikmati sebagai camilan
+          bersama keluarga maupun teman.
         </p>
       </div>
-
     </div>
   </section>
 
   <!-- KATALOG PRODUK -->
   <section class="products" id="produk">
-
     <div class="section-title">
       <h2>Menu Favorit Kami</h2>
-      <p>Pilih camilan favoritmu dan nikmati kelezatannya!</p>
+      <p>Pilih menu kesukaanmu dan nikmati kelezatannya!</p>
     </div>
 
     <div class="product-list">
 
-      <!-- PRODUK 1 -->
       <div class="product-card">
-
         <img
-          src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=800&q=85"
+          src="https://images.unsplash.com/photo-1551754655-cd27e38d2076?auto=format&fit=crop&w=800&q=85"
           alt="Jagung Susu Keju">
 
         <div class="product-info">
           <h3>Jagung Susu Keju</h3>
-
-          <p>
-            Perpaduan jagung manis, susu, dan taburan keju
-            yang gurih dan nikmat.
-          </p>
-
+          <p>Jagung manis dengan perpaduan susu dan taburan keju.</p>
           <div class="price">Rp8.000 – Rp13.000</div>
-
-          <a class="btn" href="#kontak">Lihat Lokasi</a>
         </div>
-
       </div>
 
-      <!-- PRODUK 2 -->
       <div class="product-card">
-
         <img
-          src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?auto=format&fit=crop&w=800&q=85"
+          src="https://images.unsplash.com/photo-1511381939415-e44015466834?auto=format&fit=crop&w=800&q=85"
           alt="Jagung Cokelat Keju">
 
         <div class="product-info">
           <h3>Jagung Cokelat Keju</h3>
-
-          <p>
-            Jagung manis dengan perpaduan cokelat dan
-            keju yang menciptakan rasa istimewa.
-          </p>
-
+          <p>Jagung manis dengan perpaduan cokelat dan keju yang lezat.</p>
           <div class="price">Rp10.000 – Rp15.000</div>
-
-          <a class="btn" href="#kontak">Lihat Lokasi</a>
         </div>
-
       </div>
 
-      <!-- PRODUK 3 -->
       <div class="product-card">
-
         <img
           src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=800&q=85"
           alt="Ketan Susu Keju">
 
         <div class="product-info">
           <h3>Ketan Susu Keju</h3>
-
-          <p>
-            Ketan dengan tambahan susu dan keju
-            yang lembut serta gurih.
-          </p>
-
+          <p>Ketan lembut dengan tambahan susu dan taburan keju.</p>
           <div class="price">Rp8.000 – Rp13.000</div>
-
-          <a class="btn" href="#kontak">Lihat Lokasi</a>
         </div>
-
       </div>
 
     </div>
@@ -437,59 +394,42 @@
   <!-- PROMOSI -->
   <section class="promo">
     <h2>Yuk, Nikmati Camilan Favoritmu!</h2>
-
-    <p>
-      Rasa manis dan gurih dalam setiap sajian.
-      Datang dan pilih menu favoritmu!
-    </p>
-
-    <a class="btn"
-       href="https://www.google.com/maps/search/?api=1&query=JL+Ps+Lama+No+4+Tanjungsari+Sumedang"
-       target="_blank">
-      Kunjungi Lokasi Kami
-    </a>
+    <p>Rasa manis dan gurih dalam satu sajian yang bikin ketagihan.</p>
+    <a class="btn" href="#kontak">Kunjungi Lokasi Kami</a>
   </section>
 
   <!-- KONTAK DAN LOKASI -->
   <section class="contact" id="kontak">
-
     <div class="section-title">
-      <h2>Informasi Lokasi</h2>
+      <h2>Informasi Usaha</h2>
       <p>Temukan dan kunjungi tempat kami!</p>
     </div>
 
     <div class="contact-info">
+      <p>🌽 <strong>Nama Usaha:</strong><br>Jasuke</p>
 
-      <p>
-        🌽 <strong>Nama Usaha:</strong><br>
-        Jasuke
-      </p>
-
-      <p>
-        📍 <strong>Alamat:</strong><br>
+      <p>📍 <strong>Alamat:</strong><br>
         JL. Ps. Lama No. 4, Tanjungsari
       </p>
 
-      <p>
-        🕚 <strong>Jam Operasional:</strong><br>
+      <p>🕚 <strong>Jam Operasional:</strong><br>
         11.00 WIB – Selesai
       </p>
 
       <p>
         <a class="btn"
-           href="https://www.google.com/maps/search/?api=1&query=JL+Ps+Lama+No+4+Tanjungsari+Sumedang"
-           target="_blank">
+           href="https://www.google.com/maps/search/?api=1&query=JL.+Ps.+Lama+No.+4+Tanjungsari+Sumedang"
+           target="_blank" rel="noopener">
           Lihat Lokasi di Google Maps
         </a>
       </p>
-
     </div>
   </section>
 
   <!-- FOOTER -->
   <footer>
     <p>© 2026 Jasuke. Semua Hak Dilindungi.</p>
-    <p>Manis Jagungnya, Gurih Kejunya!</p>
+    <p>Manis, Gurih, dan Bikin Nagih!</p>
   </footer>
 
 </body>
